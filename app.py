@@ -56,7 +56,7 @@ st.markdown("""
         margin-bottom: 1rem;
     }
 </style>
-""", unsafe_allowed_html=True)
+""", unsafe_allow_html=True)
 
 # Session State Initialization
 if "workflow_running" not in st.session_state:
@@ -136,7 +136,7 @@ if run_button:
             for log in logs_list:
                 logs_html += f"<div>{log}</div>"
             logs_html += "</div>"
-            status_container.markdown(logs_html, unsafe_allowed_html=True)
+            status_container.markdown(logs_html, unsafe_allow_html=True)
             
         try:
             # Initialize LangGraph graph
